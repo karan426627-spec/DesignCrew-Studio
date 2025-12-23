@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design-Crew-Studio</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="w-full bg-[#C8A85B] py-1">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex items-center justify-between h-16">
+
+        <!-- Logo -->
+        <a href="/">
+          <img src="./img/logo.png" alt="Logo" class="h-30 w-auto object-contain cursor-pointer"/>
+        </a>
+
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center space-x-8 text-white font-medium">
+          <a href="#work" class="hover:opacity-80 transition">Our Work</a>
+          <a href="#services" class="hover:opacity-80 transition">Our Services</a>
+          <a href="#reviews" class="hover:opacity-80 transition">Our Reviews</a>
+          <a href="#team" class="hover:opacity-80 transition">Our Team</a>
+          <a href="#contact" class="hover:opacity-80 transition">Contact Us</a>
+
+          <!-- Get a Quote Button -->
+          <a
+            href="https://wa.me/919999999999?text=Hello%20I%20would%20like%20to%20get%20a%20quote"
+            target="_blank"
+            class="bg-white text-[#C8A85B] px-5 py-2 rounded-full font-semibold hover:bg-opacity-90 transition"
+          >
+            Get a Quote
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden text-white cursor-pointer">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="menu" class="hidden md:hidden bg-[#C8A85B] px-6 pb-4">
+      <div class="flex flex-col space-y-4 text-white font-medium">
+        <a href="#work">Our Work</a>
+        <a href="#services">Our Services</a>
+        <a href="#reviews">Our Reviews</a>
+        <a href="#team">Our Team</a>
+        <a href="#contact">Contact Us</a>
+
+        <!-- Mobile Get a Quote -->
+        <a
+          href="https://wa.me/919999999999?text=Hello%20I%20would%20like%20to%20get%20a%20quote"
+          target="_blank"
+          class="bg-white text-[#C8A85B] text-center px-5 py-2 rounded-full font-semibold"
+        >
+          Get a Quote
+        </a>
+      </div>
+    </div>
+  </nav>
+
+<!-- Offer Bar -->
+  <div class="w-full bg-[#201d17] overflow-hidden">
+    <div class="whitespace-nowrap py-2 text-white font-semibold animate-offer pause-on-hover cursor-pointer">
+      🎉 Limited Time Offer: Get 20% OFF on All Services — Contact Us Today!
+      <span class="mx-10">
+        🎉 Limited Time Offer: Get 20% OFF on All Services — Contact Us Today!
+      </span>
+    </div>
+  </div>
+
+<!-- carousel -->
+    <div class="carousel-wrapper">
+  <div class="carousel-track">
+
+    <!-- Clone last slide for seamless looping -->
+    <div class="slide">
+      <img src="./img/slide1.jpg" alt="Slide 4">
+    </div>
+
+    <div class="slide">
+      <img src="./img/slide1.jpg" alt="Slide 1">
+    </div>
+    <div class="slide">
+      <img src="./img/slide1.jpg" alt="Slide 2">
+    </div>
+    <div class="slide">
+      <img src="./img/slide1.jpg" alt="Slide 3">
+    </div>
+    <div class="slide">
+      <img src="./img/slide1.jpg" alt="Slide 4">
+    </div>
+
+    <!-- Clone first slide for seamless looping -->
+    <div class="slide">
+      <img src="img1.jpg" alt="Slide 1">
+    </div>
+
+  </div>
+
+  <!-- Invisible buttons -->
+  <button class="nav prev"></button>
+  <button class="nav next"></button>
+</div>
+
+<!-- Our Work Section -->
+<section id="our-work" class="py-16 bg-[#e6c371]">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center text-[#C8A85B] mb-10">Our Work</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+      <!-- Dummy Work Items -->
+      <div class="work-item border rounded-lg overflow-hidden shadow-lg">
+        <img src="https://via.placeholder.com/300x300?text=Work+1" alt="Work 1" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-semibold text-lg">Art & Sketch</h3>
+          <p class="text-gray-600 text-sm">Sample description of artwork.</p>
+        </div>
+      </div>
+
+      <div class="work-item border rounded-lg overflow-hidden shadow-lg">
+        <img src="https://via.placeholder.com/300x300?text=Work+2" alt="Work 2" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-semibold text-lg">Handmade Crafts</h3>
+          <p class="text-gray-600 text-sm">Sample description of craft item.</p>
+        </div>
+      </div>
+
+      <div class="work-item border rounded-lg overflow-hidden shadow-lg">
+        <img src="https://via.placeholder.com/300x300?text=Work+3" alt="Work 3" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-semibold text-lg">Digital Design</h3>
+          <p class="text-gray-600 text-sm">Sample description of digital work.</p>
+        </div>
+      </div>
+
+      <div class="work-item border rounded-lg overflow-hidden shadow-lg">
+        <img src="https://via.placeholder.com/300x300?text=Work+4" alt="Work 4" class="w-full h-64 object-cover">
+        <div class="p-4">
+          <h3 class="font-semibold text-lg">Website Design</h3>
+          <p class="text-gray-600 text-sm">Sample description of website project.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Services Section -->
+<section id="our-services" class="py-16 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center text-[#C8A85B] mb-12">Our Services</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Art & Handmade Creations -->
+      <div class="service-card p-6 border rounded-lg shadow hover:shadow-xl transition duration-300">
+        <h3 class="text-2xl font-semibold mb-4 text-[#C8A85B]">🖌 Art & Handmade Creations</h3>
+        <ul class="text-gray-700 list-disc list-inside space-y-2">
+          <li>Custom Sketch & Portrait Making (Single, couple, family & group sketches)</li>
+          <li>Hand Embroidery Art (Names, dates, couple designs, framed art)</li>
+          <li>Handmade Crafts & Artistic Gifts</li>
+          <li>Customized Bouquet Making (Couples, birthdays, anniversaries, events)</li>
+        </ul>
+      </div>
+
+      <!-- Digital & Creative Services -->
+      <div class="service-card p-6 border rounded-lg shadow hover:shadow-xl transition duration-300">
+        <h3 class="text-2xl font-semibold mb-4 text-[#C8A85B]">💻 Digital & Creative Services</h3>
+        <ul class="text-gray-700 list-disc list-inside space-y-2">
+          <li>Photo Editing & Retouching</li>
+          <li>Video Editing (Reels, short videos, promos)</li>
+          <li>Logo Design & Brand Identity</li>
+          <li>Graphic Designing (Posters, banners, flyers)</li>
+          <li>Social Media Post & Creative Design</li>
+        </ul>
+      </div>
+
+      <!-- Web Services -->
+      <div class="service-card p-6 border rounded-lg shadow hover:shadow-xl transition duration-300">
+        <h3 class="text-2xl font-semibold mb-4 text-[#C8A85B]">🌐 Web Services</h3>
+        <ul class="text-gray-700 list-disc list-inside space-y-2">
+          <li>Website Design & Development (One-time website creation only)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Our Team Section -->
+<section id="our-team" class="py-16 bg-gray-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-4xl font-bold text-center text-[#C8A85B] mb-12">
+      Our Team
+    </h2>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 justify-items-center">
+
+      <!-- Founder -->
+      <div class="team-card">
+        <div class="team-img">
+          <img src="./img/member-1.jpg" alt="Founder">
+        </div>
+        <h3>Kirti Bhushan</h3>
+        <p>Founder</p>
+      </div>
+
+      <!-- Co-Founder -->
+      <div class="team-card">
+        <div class="team-img">
+          <img src="./img/member-2.jpg" alt="Co-Founder">
+        </div>
+        <h3>Dhritishman</h3>
+        <p>Co-Founder</p>
+      </div>
+
+      <!-- Project Manager -->
+      <div class="team-card">
+        <div class="team-img">
+          <img src="./img/member-3.jpg" alt="Project Manager">
+        </div>
+        <h3>Bhargab</h3>
+        <p>Project Manager</p>
+      </div>
+
+      <!-- Artist & Designer -->
+      <div class="team-card">
+        <div class="team-img">
+          <img src="./img/member-4.jpg" alt="Artist & Designer">
+        </div>
+        <h3>Sadhana</h3>
+        <p>Artist & Designer</p>
+      </div>
+
+      <!-- Craftsperson -->
+      <div class="team-card">
+        <div class="team-img">
+          <img src="./img/member-5.jpg" alt="Craftsperson">
+        </div>
+        <h3>Sadhana</h3>
+        <p>Craftsperson</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="py-20 bg-[#F9F7F2]">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Heading -->
+    <div class="text-center mb-14">
+      <h2 class="text-4xl font-semibold text-[#3A3A3A]">
+        Contact <span class="text-[#C8A85B]">Us</span>
+      </h2>
+      <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+        Have a project in mind or need our services?  
+        We’d love to hear from you.
+      </p>
+    </div>
+
+    <!-- Content -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+      <!-- Left Info -->
+      <div class="space-y-6">
+        <h3 class="text-2xl font-medium text-[#3A3A3A]">
+          Get in Touch
+        </h3>
+        <p class="text-gray-600">
+          Reach out to us for collaborations, custom work, or any inquiries.
+          Our team will respond as soon as possible.
+        </p>
+
+        <div class="space-y-4">
+          <p class="text-gray-700">
+            📍 <span class="ml-2">India</span>
+          </p>
+          <p class="text-gray-700">
+            📧 <span class="ml-2">contact@yourbrand.com</span>
+          </p>
+          <p class="text-gray-700">
+            📞 <span class="ml-2">+91 98765 43210</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="bg-white rounded-2xl shadow-lg p-8">
+  <form id="contact-form" class="space-y-6">
+
+    <div>
+      <label class="block text-sm text-gray-600 mb-2">Full Name</label>
+      <input
+        type="text"
+        name="user_name"
+        required
+        placeholder="Your name"
+        class="w-full rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:border-[#C8A85B]"
+      />
+    </div>
+
+    <div>
+      <label class="block text-sm text-gray-600 mb-2">Email Address</label>
+      <input
+        type="email"
+        name="user_email"
+        required
+        placeholder="Your email"
+        class="w-full rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:border-[#C8A85B]"
+      />
+    </div>
+
+    <div>
+      <label class="block text-sm text-gray-600 mb-2">Message</label>
+      <textarea
+        rows="4"
+        name="message"
+        required
+        placeholder="Your message"
+        class="w-full rounded-lg border border-gray-300 px-4 py-3 focus:outline-none focus:border-[#C8A85B]"
+      ></textarea>
+    </div>
+
+    <button
+      type="submit"
+      class="w-full bg-[#C8A85B] text-white py-3 rounded-lg font-medium hover:bg-[#b8984e] transition duration-300"
+    >
+      Send Message
+    </button>
+
+  </form>
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer class="bg-[#F3EFE6] pt-16">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <!-- Top Footer -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-[#E2D8C3]">
+
+      <!-- Brand -->
+      <div>
+        <h3 class="text-2xl font-semibold text-[#3A3A3A]">
+          Your<span class="text-[#C8A85B]">Brand</span>
+        </h3>
+        <p class="mt-4 text-gray-600 text-sm">
+          Crafting premium digital experiences with elegance,
+          creativity, and purpose.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="text-lg font-medium text-[#3A3A3A] mb-4">
+          Quick Links
+        </h4>
+        <ul class="space-y-3 text-gray-600 text-sm">
+          <li>
+            <a href="#" class="hover:text-[#C8A85B] transition">Home</a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-[#C8A85B] transition">Our Services</a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-[#C8A85B] transition">Our Work</a>
+          </li>
+          <li>
+            <a href="#" class="hover:text-[#C8A85B] transition">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="text-lg font-medium text-[#3A3A3A] mb-4">
+          Services
+        </h4>
+        <ul class="space-y-3 text-gray-600 text-sm">
+          <li>Web Design</li>
+          <li>Web Development</li>
+          <li>Brand Identity</li>
+          <li>UI / UX Design</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="text-lg font-medium text-[#3A3A3A] mb-4">
+          Contact
+        </h4>
+        <ul class="space-y-3 text-gray-600 text-sm">
+          <li>📍 India</li>
+          <li>📧 contact@yourbrand.com</li>
+          <li>📞 +91 98765 43210</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="py-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600">
+
+      <p>
+        © 2025 YourBrand. All rights reserved.
+      </p>
+
+      <!-- Social Links -->
+      <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-[#C8A85B] transition">Instagram</a>
+        <a href="#" class="hover:text-[#C8A85B] transition">LinkedIn</a>
+        <a href="#" class="hover:text-[#C8A85B] transition">Twitter</a>
+      </div>
+
+    </div>
+
+  </div>
+</footer>
+
+
+
+<!-- JS -->
+
+<script>
+// sandwhich
+
+const btn = document.getElementById("menu-btn");
+const menu = document.getElementById("menu");
+
+btn.addEventListener("click", () => {
+  menu.classList.toggle("hidden")});
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js">
+// carousel
+const track = document.querySelector('.carousel-track');
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.querySelector('.prev');
+const nextBtn = document.querySelector('.next');
+
+let index = 1; // start from first real slide
+const slideCount = slides.length;
+const intervalTime = 4000;
+let interval;
+let isTransitioning = false;
+
+// Set initial position to first real slide
+track.style.transform = `translateX(-${index * 100}%)`;
+
+// Move Slide
+function moveSlide() {
+  if(isTransitioning) return;
+  isTransitioning = true;
+  track.style.transition = 'transform 0.8s ease-in-out';
+  track.style.transform = `translateX(-${index * 100}%)`;
+}
+
+// Next Slide
+function nextSlide() {
+  index++;
+  moveSlide();
+  resetAuto();
+}
+
+// Prev Slide
+function prevSlide() {
+  index--;
+  moveSlide();
+  resetAuto();
+}
+
+// Auto Slide
+function startAuto() {
+  interval = setInterval(nextSlide, intervalTime);
+}
+function resetAuto() {
+  clearInterval(interval);
+  startAuto();
+}
+
+// Transition End (Seamless looping)
+track.addEventListener('transitionend', () => {
+  isTransitioning = false;
+  if(index === slideCount - 1) { // if last clone
+    track.style.transition = 'none';
+    index = 1;
+    track.style.transform = `translateX(-${index * 100}%)`;
+  }
+  if(index === 0) { // if first clone
+    track.style.transition = 'none';
+    index = slideCount - 2;
+    track.style.transform = `translateX(-${index * 100}%)`;
+  }
+});
+
+// Buttons
+nextBtn.addEventListener('click', nextSlide);
+prevBtn.addEventListener('click', prevSlide);
+
+// Touch / Drag
+let startX = 0;
+let currentX = 0;
+let dragging = false;
+
+track.addEventListener('touchstart', e => {
+  startX = e.touches[0].clientX;
+  dragging = true;
+  track.style.transition = 'none';
+});
+
+track.addEventListener('touchmove', e => {
+  if(!dragging) return;
+  currentX = e.touches[0].clientX;
+  const diff = currentX - startX;
+  track.style.transform = `translateX(-${index * 100 - diff / track.clientWidth * 100}%)`;
+});
+
+track.addEventListener('touchend', e => {
+  dragging = false;
+  const diff = currentX - startX;
+  if(diff > 50) prevSlide();
+  else if(diff < -50) nextSlide();
+  else moveSlide();
+});
+
+// Start Auto Slide
+startAuto();
+
+// mail form
+  (function () {
+    emailjs.init("ARV0tOxREtm657-tl"); // replace
+  })();
+
+  document
+    .getElementById("contact-form")
+    .addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      emailjs.sendForm(
+        "service_c5vcrvx",
+        "template_402k2km",
+        this
+      ).then(
+        function () {
+          alert("Message sent successfully!");
+        },
+        function (error) {
+          alert("Failed to send message. Try again.");
+        }
+      );
+
+      this.reset();
+    });
+</script>
+  
+</body>
+</html>
